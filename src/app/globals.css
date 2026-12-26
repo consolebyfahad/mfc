@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --mfc-cream: #fff9ee;
+  --mfc-gold: #f5c842;
+  --mfc-orange: #f07828;
+  --mfc-red: #d91f1a;
+}
+
+@theme inline {
+  --color-mfc-cream: var(--mfc-cream);
+  --color-mfc-gold: var(--mfc-gold);
+  --color-mfc-orange: var(--mfc-orange);
+  --color-mfc-red: var(--mfc-red);
+  --font-sans: var(--font-nunito), system-ui, sans-serif;
+}
+
+body {
+  background: var(--mfc-cream);
+}
+
+.policy-heading {
+  @apply mt-8 text-xl font-extrabold text-red-700 first:mt-0;
+}
+
+.policy-sub {
+  @apply mt-4 text-base font-bold text-amber-950;
+}
+
+.policy-list {
+  @apply mt-2 list-inside list-disc space-y-1 pl-1;
+}
+
+.prose-policy p {
+  @apply leading-relaxed;
+}
